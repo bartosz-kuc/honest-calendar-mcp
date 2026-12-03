@@ -1,5 +1,7 @@
 # honest-calendar-mcp
 
+[![bartosz-kuc/honest-calendar-mcp MCP server](https://glama.ai/mcp/servers/bartosz-kuc/honest-calendar-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bartosz-kuc/honest-calendar-mcp)
+
 Local Google Calendar MCP server. Your calendar data never leaves your machine except to Google. No third party in the middle.
 
 Companion project to [honest-gmail-mcp](https://github.com/bartosz-kuc/honest-gmail-mcp).
