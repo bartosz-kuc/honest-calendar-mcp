@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "honest-calendar-mcp"
-version = "0.2.0"
+version = "0.2.1"
 description = "Local MCP server for Google Calendar — read, create, update events with your Google account directly."
 readme = "README.md"
 license = "MIT"

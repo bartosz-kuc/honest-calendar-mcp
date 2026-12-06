@@ -35,7 +35,7 @@ def main() -> None:
     try:
         TOKEN_PATH.chmod(0o600)
     except OSError:
-        pass
+        pass  # best effort: some filesystems (e.g. Windows) ignore POSIX modes
     print(f"OK: token written to {TOKEN_PATH}")
 
 
