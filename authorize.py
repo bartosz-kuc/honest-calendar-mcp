@@ -1,4 +1,6 @@
 #!/usr/bin/env python
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """One-shot OAuth authorizer for honest-calendar-mcp (multi-account).
 
 Opens a browser, you pick the Google account and grant Calendar access, and the

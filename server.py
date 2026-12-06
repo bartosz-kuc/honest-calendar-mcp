@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """honest-calendar-mcp — minimal Google Calendar MCP server.
 
 Exposes 6 tools over MCP stdio: list_calendars, list_events, get_event,
